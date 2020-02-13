@@ -42,7 +42,7 @@ The MetaMLST consists of four phases:
 # Specific Documentation
 ***
 
-+ [**metamlst-index.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-index)) (index- and DB- building, Step 1)
++ [**metamlst-index.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-index) (index- and DB- building, Step 1)
 + [**Bowtie2**](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) (Sequences Alignment, Step 2)
 + [**metamlst.py**](https://github.com/SegataLab/metamlst/wiki/metamlst) (Aligned Samples processing, Step 3)
 + [**metamlst-merge.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-merge) (Multi-Samples merger, Step 4)
@@ -56,26 +56,22 @@ The MetaMLST consists of four phases:
 
 **Step 1:** Clone the repository (or download and extract the full repository from https://github.com/SegataLab/metamlst/):	
 ```
-#!bash
 git clone -recurse-submodules https://github.com/SegataLab/metamlst.git
 cd metamlst
 ```
 
 **Step 2:** Create a Bowtie2 index from the default MetaMLST database. 
 ```
-#!bash
 metamlst-index.py -i bowtie_index
 ```
 
 **Step 3:** Use the index to map your FASTQ file(s):
 ```
-#!bash
 bowtie2 --very-sensitive-local -a --no-unal -x bowtie_index -U YOUR_READS.FASTQ | samtools view -bS - > YOUR_ALIGNMENTS.bam
 ```
 
 **Step 4:** Run MetaMLST on the BAM file. The results will be saved in ./out:
 ```
-#!bash
 metamlst.py YOUR_ALIGNMENTS.bam
 ```
 
@@ -83,7 +79,6 @@ metamlst.py YOUR_ALIGNMENTS.bam
 
 **Step 5:** Run MetaMLST-merge on the the metamlst.py output files. The results will be saved in ./out/merged: 
 ```
-#!bash
 metamlst-merge.py ./out
 ```
 
@@ -104,7 +99,6 @@ Run the following test script: **./metamlst_examples/1_single_sample/test.sh**.
 The sample FASTQ file **SRS013261_epidermidis.fastq** contains a subsets of the HMP sample SRS013261. The script executes the following commands:
 
 ```
-#!bash
 #Generate a Bowtie2 index from the pre-made database
 metamlst-index.py -i bowtie_MmetaMLST
 
@@ -119,7 +113,7 @@ metamlst-merge.py ./out/
 ```
 This is a list of the output files produced by MetaMLST at the end of the test-script:
 
-|--|-----------------------------------|------|-------------|
+
 |- | File (in /examples/single_sample) | Type | Description|
 |--|-----------------------------------|------|-------------|
 |1 |sepidermidis.db|MetaMLST Database|Contains STs and sequences|
@@ -134,7 +128,6 @@ Run the following test script: **./metamlst_examples/2_single_sample_custom_db/t
 As for example 1, SRS013261_epidermidis.fastq contains a subsets of the HMP sample SRS013261. The script executes the following commands:
 
 ```
-#!bash
 #Create Database with the sequences from MLST_sepidermidis.fasta"
 metamlst-index.py -s MLST_sepidermidis.fasta sepidermidis.db 
 
@@ -163,7 +156,6 @@ Run the following test script: **./metamlst_examples/3_single_sample_multiple_sp
 MetaMLST is executed on a single file, with the pre-made database, idenifying *S. epidermidis* and *P. acnes*. The script executes the following commands:
 
 ```
-#!bash
 #Generate a Bowtie2 index
 metamlst-index.py -i bowtie_sepidermidis
 
@@ -185,7 +177,6 @@ metamlst.py can be run on multiple samples before the MetaMLST-merge step, and c
 Run the following test script: **./metamlst_examples/4_two_samples_with_metadata/test.sh**.
 
 ```
-#!bash
 #Generate a Bowtie2 index
 metamlst-index.py -i bowtie_MmetaMLST
 

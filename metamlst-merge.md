@@ -68,7 +68,7 @@ optional arguments:
 
 ##▸ Interface
 
-![MetaMLST-Output](https://github.com/SegataLab/metamlst/wiki/images/metamlst_2.png?token=eac7072f4ce63b864d5cb44ddeb4cf9c3e108ee7&rev=725eb86c81f6d2930d233723197a9aabe6e40d06)
+![MetaMLST-Output](https://github.com/SegataLab/metamlst/wiki/images/metamlst_2.png)
 
 ▲ *The output of metamlst-merge.py: for each organism the list of detected STs is reported, distinguishing by:*
 
