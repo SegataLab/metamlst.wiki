@@ -82,12 +82,11 @@ optional arguments:
 
 ##▸ Example
 ```
-#!bash
 metamlst.py -d metamlstDB_2015.db YOUR_ALIGNMENTS.bam
 
 ```
 
-Where -metamlstDB_2015.db is the MetaMLST-database and YOUR_ALIGNMENTS.bam is a Bowtie2 mapped BAM file, as done [**here**](https://github.com/SegataLab/metamlst/wiki/Home#markdown-header-example-1-type-s-epidermidis-in-a-single-sample)
+Where -metamlstDB_2015.db is the MetaMLST-database and YOUR_ALIGNMENTS.bam is a Bowtie2 mapped BAM file, as done [**here**](https://github.com/SegataLab/metamlst/wiki/Home#-example-1-type-s-epidermidis-in-a-single-sample)
 
 ##▸ Interface
 
@@ -117,20 +116,17 @@ Notes|Specifies whether the allele is a new allele (NEW) or not (--)
 ### Low stringency thresholds (*not recommended*)
 
 ```
-#!bash
 metamlst.py -d metamlstDB_2015.db --max_xm 10 --minscore 40 --min_accuracy 0.5 YOUR_ALIGNMENTS.bam 
 ```
 
 ### Applying a filter for specific organisms
 
 ```
-#!bash
 metamlst.py -d metamlstDB_2015.db --filter sepidermidis,pacnes,saureus YOUR_ALIGNMENTS.bam 
 ```
 
 *Note: you can view the list of available species-keys for filtering using:*
 
 ```
-#!bash
 metaMLST-index.py --listkeys metamlstDB_2015.db
 ```
