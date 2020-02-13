@@ -1,10 +1,9 @@
-MetaMLST
-Multilocus Sequence Typing from metagenomic data
+MetaMLST: Multilocus Sequence Typing from metagenomic data
 -------------
 MetaMLST is a computational tool for **strain level identification** from metagenomic data. It exploits the Multi Locus Sequence Typing approach and performs and *in-silico* reconstruction of the MLST-specific loci. 
 
 
-# Requirements
+## Requirements
 ***
 To use MetaMLST you will need the following packages and tools:
 
@@ -15,7 +14,7 @@ To use MetaMLST you will need the following packages and tools:
 * Python3
 
 
-# Input & Output
+## Input & Output
 ***
 
 MetaMLST takes as input **Shotgun Metagenomic NGS Reads** in FASTQ format (e.g. Illumina Hi-Seq). MetaMLST only works with shotgun sequencing data, and it is not applicable to 16S rRNA sequencing datasets.
@@ -27,7 +26,7 @@ MetaMLST **outputs** (by default in **./out**):
 + A tab-separated file containing the updated typing table (i.e. known and newly identified Sequence Types). One file for each species.
 + A FASTA or CSV file containing the sequences of the MLST-reconstructed loci for each sample. One file for each species. *(see the --outseqformat option)*
 
-# How it works
+## How it works
 ***
 The MetaMLST consists of four phases:
 1. Retrieval of the available MLST data and creation of the MetaMLST-db ▸ [**metamlst-index.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-index);
@@ -38,7 +37,7 @@ The MetaMLST consists of four phases:
 
 ![Schema](http://segatalab.cibio.unitn.it/images/metamlst_working_concept.jpg)
 
-# Specific Documentation
+## Specific Documentation
 ***
 
 + [**metamlst-index.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-index) (index- and DB- building, Step 1)
@@ -46,7 +45,7 @@ The MetaMLST consists of four phases:
 + [**metamlst.py**](https://github.com/SegataLab/metamlst/wiki/metamlst) (Aligned Samples processing, Step 3)
 + [**metamlst-merge.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-merge) (Multi-Samples merger, Step 4)
 
-# How do I make it work?
+## How do I make it work?
 ***
 
 ### ▸ Quick Start
