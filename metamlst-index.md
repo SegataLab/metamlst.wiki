@@ -120,6 +120,3 @@ Generally, the typing file must be formatted in the following way:
 * columns should not contain any other information (e.g. clonal complexes, ST-complex... etc). The script however ignores the followings: *clonal_complex*,*species*,*mlst_clade*.
 
 You can find an example file [here](https://bitbucket.org/CibioCM/metamlst/src/fe15fd9dedaed8548da8877497b98cfd85966174/examples/2_single_sample_custom_db/MLST_sepidermidis_types.txt?at=default&fileviewer=file-view-default)
-
-***
-MetaMLST is a project of the [Computational Metagenomics Lab](http://segatalab.cibio.unitn.it) at CIBIO, University of Trento, Italy.

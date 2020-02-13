@@ -31,22 +31,21 @@ MetaMLST **outputs** (by default in **./out**):
 # How it works
 ***
 The MetaMLST consists of four phases:
-
-1. Retrieval of the available MLST data and creation of the MetaMLST-db ▸ [**metamlst-index.py**](https://bitbucket.org/CibioCM/metamlst/wiki/metamlst-index);
+1. Retrieval of the available MLST data and creation of the MetaMLST-db ▸ [**metamlst-index.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-index);
 	+ *This step can be skipped if you use the pre-computed database (**metamlstDB_2019.db**)*, which will be downloaded automatically if you do not specify any custom db.
 2. Mapping of the metagenomic reads against the retrieved reference sequences ▸ *(Bowtie2)*;
-3. Detection of microbial targets and reconstruction of the sample-specific MLST loci ▸ [**metamlst.py**](https://bitbucket.org/CibioCM/metamlst/wiki/metamlst);
-4. ST calling and downstream comparative analysis ▸ [**metamlst-merge.py**](https://bitbucket.org/CibioCM/metamlst/wiki/metamlst-merge)
+3. Detection of microbial targets and reconstruction of the sample-specific MLST loci ▸ [**metamlst.py**](https://github.com/SegataLab/metamlst/wiki/metamlst);
+4. ST calling and downstream comparative analysis ▸ [**metamlst-merge.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-merge)
 
 ![Schema](http://segatalab.cibio.unitn.it/images/metamlst_working_concept.jpg)
 
 # Specific Documentation
 ***
 
-+ [**metamlst-index.py**](https://bitbucket.org/CibioCM/metamlst/wiki/metamlst-index)) (index- and DB- building, Step 1)
++ [**metamlst-index.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-index)) (index- and DB- building, Step 1)
 + [**Bowtie2**](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) (Sequences Alignment, Step 2)
-+ [**metamlst.py**](https://bitbucket.org/CibioCM/metamlst/wiki/metamlst) (Aligned Samples processing, Step 3)
-+ [**metamlst-merge.py**](https://bitbucket.org/CibioCM/metamlst/wiki/metamlst-merge) (Multi-Samples merger, Step 4)
++ [**metamlst.py**](https://github.com/SegataLab/metamlst/wiki/metamlst) (Aligned Samples processing, Step 3)
++ [**metamlst-merge.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-merge) (Multi-Samples merger, Step 4)
 
 # How do I make it work?
 ***
@@ -55,10 +54,10 @@ The MetaMLST consists of four phases:
 
 **Step 0:** Make sure you have all the requirements installed and available.
 
-**Step 1:** Clone the repository (or download and extract the full package from https://bitbucket.org/CibioCM/metamlst/downloads):	
+**Step 1:** Clone the repository (or download and extract the full repository from https://github.com/SegataLab/metamlst/):	
 ```
 #!bash
-hg clone https://bitbucket.org/CibioCM/metamlst
+git clone -recurse-submodules https://github.com/SegataLab/metamlst.git
 cd metamlst
 ```
 
@@ -90,7 +89,7 @@ metamlst-merge.py ./out
 
 ## Examples ##
 
-You can find example-scripts here: [**MetaMLST Examples**](https://bitbucket.org/CibioCM/metamlst/downloads/metamlst_examples.zip). Unpack the archive and follow the instructions below to run MetaMLST on these test HMP samples. In each example, replace the ``.fastq`` file with your raw reads to run MetaMLST on your samples.
+You can find example-scripts here: [**MetaMLST Examples**](https://github.com/SegataLab/metamlst/downloads/metamlst_examples.zip). Unpack the archive and follow the instructions below to run MetaMLST on these test HMP samples. In each example, replace the ``.fastq`` file with your raw reads to run MetaMLST on your samples.
 
 Be sure to have metamlst scripts folder in your system path:
 
@@ -120,11 +119,12 @@ metamlst-merge.py ./out/
 ```
 This is a list of the output files produced by MetaMLST at the end of the test-script:
 
-- | File (in /examples/single_sample) | Type | Description
---|-----------------------------------|------|-------------
-1 |sepidermidis.db|MetaMLST Database|Contains STs and sequences|
-2 |./out/merged/sepidermidis_report.txt|MetaMLST Report File|Contains the aggregate analysis for all the samples, regarding *S. epidermidis*. This file contains |the MLST typing of each high-quality sample.
-3 |./out/merged/sepidermidis_ST.txt|MetaMLST ST File|Contains the new *S. epidermidis* ST table after the analys (all the known profiles plus the new profiles detected in the samples).
+|--|-----------------------------------|------|-------------|
+|- | File (in /examples/single_sample) | Type | Description|
+|--|-----------------------------------|------|-------------|
+|1 |sepidermidis.db|MetaMLST Database|Contains STs and sequences|
+|2 |./out/merged/sepidermidis_report.txt|MetaMLST Report File|Contains the aggregate analysis for all the samples, regarding *S. epidermidis*. This file contains |the MLST typing of each high-quality sample.|
+|3 |./out/merged/sepidermidis_ST.txt|MetaMLST ST File|Contains the new *S. epidermidis* ST table after the analys (all the known profiles plus the new profiles detected in the samples).|
 
 
 ### ▸ Example 2: Type *S. epidermidis* in a single sample with a custom database
@@ -201,7 +201,7 @@ metamlst.py SRS013261_epidermidis.bam -o ./out/
 metamlst-merge.py --meta test_metadata.txt ./out/
 
 ```
-The script will pair the metadata of the given file with the report-file generated for each species in **./out/merged**. The metadata file is a tab-separated table where each row is a sample and each column is a metadata field. The first row is a header. The sampleID (i.e. the name of the file, without extension) must be specified in the first column. A different column can be used, providing the --idField option to **metamlst-merge.py**. See the related page: [**metaMLST-merge**](https://bitbucket.org/CibioCM/metamlst/wiki/metamlst-merge)
+The script will pair the metadata of the given file with the report-file generated for each species in **./out/merged**. The metadata file is a tab-separated table where each row is a sample and each column is a metadata field. The first row is a header. The sampleID (i.e. the name of the file, without extension) must be specified in the first column. A different column can be used, providing the --idField option to **metamlst-merge.py**. See the related page: [**metaMLST-merge**](https://github.com/SegataLab/metamlst/wiki/metamlst-merge)
 
 ### ▸ Example 5: Type *S. epidermidis* and *P. acnes* in multiple samples (+ metadata)
 
@@ -216,11 +216,11 @@ metamlst-merge.py -d --meta sample_metadata.txt --outseqformat A ./out
 ```
 Minimum Spanning Trees are a common way to analyse MLST data. Using the typing table (**./out/merged/pacnes_ST.txt**) and the report file (**./out/merged/pacnes_report.txt**) you can generate a Minimum Spanning Tree with [**PHYLOViZ**](http://www.phyloviz.net/)) (*the report file can be used as an isolate file to colour the graph according to the metadata*):
 
-![MST generated with PHYLOViZ](https://bytebucket.org/CibioCM/metamlst/wiki/images/mst.jpg?rev=c3254bdf82e868c4e2bce25b474c6615c00e1961)
+![MST generated with PHYLOViZ](https://github.com/SegataLab/metamlst/wiki/images/mst.jpg?rev=c3254bdf82e868c4e2bce25b474c6615c00e1961)
 
 ▲ *A Minimum Spanning Tree generated from the 27 genomes coloured by metadata field "Metadata_Field_1) plus the available Reference STs for P. acnes (brown)*
 
-Using the **--outseqformat A** option in MetaMLST-merge, you can generate an additional file: **./out/merged/pacnes_sequences.fna**, containing the aligned and concatenated sequences of each locus of the 27 samples analysed. By default (see [**metamlst-merge.py**](https://bitbucket.org/CibioCM/metamlst/wiki/metamlst-merge)) there is one entry for each sample. 
+Using the **--outseqformat A** option in MetaMLST-merge, you can generate an additional file: **./out/merged/pacnes_sequences.fna**, containing the aligned and concatenated sequences of each locus of the 27 samples analysed. By default (see [**metamlst-merge.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-merge)) there is one entry for each sample. 
 
 This file can be supplied directly to any phylogenetic-tree software such as [**RAxML**](http://sco.h-its.org/exelixis/web/software/raxml/index.html) and the tree can be viewd with [**Archaeopteryx**](https://sites.google.com/site/cmzmasek/home/software/archaeopteryx):
 
@@ -229,7 +229,7 @@ mkdir ~/5_phylogenetic_analysis_trees/
 raxmlHPC-PTHREADS-SSE3 -T 4 -m GTRCAT -s ./out/merged/pacnes_sequences.fna -w ~/5_phylogenetic_analysis_trees/ -n pacnes_trees -p 12345;
 ```
 
-![Tree generated with RAxML](https://bytebucket.org/CibioCM/metamlst/wiki/images/tree.jpg?rev=c3254bdf82e868c4e2bce25b474c6615c00e1961)
+![Tree generated with RAxML](https://github.com/SegataLab/metamlst/wiki/images/tree.jpg)
 
 ▲ *A Phylogenetic Tree built with RAxML on the concatenated MLST loci of the 27 samples analysed in this example*
 
@@ -240,7 +240,7 @@ MetaMLST allows to update the database with newly detected sequnces and typing. 
 Run the following test script: **./metamlst_examples/6_reuse_the_db/test.sh**. The script executes the steps of **Example 4** on the SRS015937 sample, that harbors a new ST of *S. epidermidis*. The script then updates the database with:
 
 + The updated sequences (./out/merged/sepidermidis_sequences.fna) (generated with the **--outseqformat B** of MetaMLST-merge)
-+ The updated ST table (./out/merged/sepidermidis_ST.txt), modified to include "#sepidermidis|Staphylococcus epidermidis" as first line.
++ The updated ST table (./out/merged/sepidermidis_ST.txt), modified to include *"#sepidermidis|Staphylococcus epidermidis"* as first line.
 
 The pipeline is then re-run on the same sample, but with the new Database. The ST-100001 is then considered as "Known" (i.e. previously detected)
 
@@ -262,10 +262,3 @@ The pipeline is then re-run on the same sample, but with the new Database. The S
 
 + [PHYLOViZ](http://www.phyloviz.net/): Minimum Spanning Trees generation and visualization
 + [Archaeopteryx](https://sites.google.com/site/cmzmasek/home/software/archaeopteryx): Phylogenetic Trees viewer
-
-# Reference
-***
-* Moreno Zolfo, Adrian Tett, Olivier Jousson, Claudio Donati and Nicola Segata - **[MetaMLST: multi-locus strain-level bacterial typing from metagenomic samples](http://nar.oxfordjournals.org/content/early/2016/09/19/nar.gkw837.full)** - *Nucleic Acids Research, 2016* DOI: 10.1093/nar/gkw837
-
-***
-MetaMLST is a project of the [Computational Metagenomics Lab](http://segatalab.cibio.unitn.it) at CIBIO, University of Trento, Italy.

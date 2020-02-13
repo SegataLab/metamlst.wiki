@@ -87,11 +87,11 @@ metamlst.py -d metamlstDB_2015.db YOUR_ALIGNMENTS.bam
 
 ```
 
-Where -metamlstDB_2015.db is the MetaMLST-database and YOUR_ALIGNMENTS.bam is a Bowtie2 mapped BAM file, as done [**here**](https://bitbucket.org/CibioCM/metamlst/wiki/Home#markdown-header-example-1-type-s-epidermidis-in-a-single-sample)
+Where -metamlstDB_2015.db is the MetaMLST-database and YOUR_ALIGNMENTS.bam is a Bowtie2 mapped BAM file, as done [**here**](https://github.com/SegataLab/metamlst/wiki/Home#markdown-header-example-1-type-s-epidermidis-in-a-single-sample)
 
 ##▸ Interface
 
-![MetaMLST-Output](https://bytebucket.org/CibioCM/metamlst/wiki/images/metamlst_1.png?token=ea79774cf1f21fae439c56fb6cbcff46d6e9e2fa&rev=b7608d5122bf3bec67cca65ab79afd76974bb8db)
+![MetaMLST-Output](https://github.com/SegataLab/metamlst/wiki/images/metamlst_1.png?token=ea79774cf1f21fae439c56fb6cbcff46d6e9e2fa&rev=b7608d5122bf3bec67cca65ab79afd76974bb8db)
 
 ▲ *The output of metamlst.py: for each detected organism, the closest reference allele is determined. The pipeline then reconstructs the loci reporting:*
 
@@ -134,6 +134,3 @@ metamlst.py -d metamlstDB_2015.db --filter sepidermidis,pacnes,saureus YOUR_ALIG
 #!bash
 metaMLST-index.py --listkeys metamlstDB_2015.db
 ```
-
-***
-MetaMLST is a project of the [Computational Metagenomics Lab](http://segatalab.cibio.unitn.it) at CIBIO, University of Trento, Italy.

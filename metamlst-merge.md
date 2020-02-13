@@ -68,7 +68,7 @@ optional arguments:
 
 ##▸ Interface
 
-![MetaMLST-Output](https://bytebucket.org/CibioCM/metamlst/wiki/images/metamlst_2.png?token=eac7072f4ce63b864d5cb44ddeb4cf9c3e108ee7&rev=725eb86c81f6d2930d233723197a9aabe6e40d06)
+![MetaMLST-Output](https://github.com/SegataLab/metamlst/wiki/images/metamlst_2.png?token=eac7072f4ce63b864d5cb44ddeb4cf9c3e108ee7&rev=725eb86c81f6d2930d233723197a9aabe6e40d06)
 
 ▲ *The output of metamlst-merge.py: for each organism the list of detected STs is reported, distinguishing by:*
 
@@ -89,5 +89,3 @@ species1_**report.txt**|MetaMLST Report File|Contains the result of aggregate an
 species1_**ST.txt**|MetaMLST ST File|Contains the new *species1* ST table after the analys (all the known profiles plus the new profiles detected in the samples).
 species1_**sequences.(fasta/csv)**|MetaMLST SEQUENCES File|Contains the sequences of the reconstructed loci for *species1*. Created only if with **--outseqformat** (see above).
 
-***
-MetaMLST is a project of the [Computational Metagenomics Lab](http://segatalab.cibio.unitn.it) at CIBIO, University of Trento, Italy.
