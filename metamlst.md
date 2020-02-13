@@ -89,19 +89,19 @@ Where -metamlstDB_2015.db is the MetaMLST-database and YOUR_ALIGNMENTS.bam is a 
 
 ## ▸ Interface
 
-![MetaMLST-Output](https://github.com/SegataLab/metamlst/wiki/images/metamlst_1.png?token=ea79774cf1f21fae439c56fb6cbcff46d6e9e2fa&rev=b7608d5122bf3bec67cca65ab79afd76974bb8db)
+![MetaMLST-Output](https://github.com/SegataLab/metamlst/wiki/images/metamlst_1.png)
 
 ▲ *The output of metamlst.py: for each detected organism, the closest reference allele is determined. The pipeline then reconstructs the loci reporting:*
 
 Output|Description|
 -----|-------------
-**Reference determination (Step 1)**|
+**Closest Allele Identification (Step 1)**|
 Locus|MLST locus name
 Avg. Coverage|Average coverage of the locus: sum of length of the reads aligning / length of the locus
 Score|MetaMLST-score of the selected Reference Allele
 Hits|Number of reads aligning to the selected Reference Allele
 Reference Allele(s)|Reference alleles
-**Loci reconstruction (Step 2)**|
+**Consensus Sequence (Step 2)**|
 Locus|MLST locus name
 Ref  |Reference allele selected
 Length|Length of the locus

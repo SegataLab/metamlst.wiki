@@ -97,7 +97,7 @@ The file must be formatted in the following way:
 * The character "_" is allowed only to separate species, locus and alleleID
 * All sequences should be identical in length, with no gaps *(best practice)*
 
-You can find an example file [here](https://bitbucket.org/CibioCM/metamlst/src/fe15fd9dedaed8548da8877497b98cfd85966174/examples/2_single_sample_custom_db/MLST_sepidermidis.fasta?at=default&fileviewer=file-view-default)
+You can find an example file [here](https://github.com/SegataLab/metamlst/wiki/examples/MLST_sepidermidis.fasta)
 
 ## ▸ Sequence Types (profiles) File format
 
@@ -119,4 +119,4 @@ Generally, the typing file must be formatted in the following way:
 * The following lines contain the profiles numeric IDs 
 * columns should not contain any other information (e.g. clonal complexes, ST-complex... etc). The script however ignores the followings: *clonal_complex*,*species*,*mlst_clade*.
 
-You can find an example file [here](https://bitbucket.org/CibioCM/metamlst/src/fe15fd9dedaed8548da8877497b98cfd85966174/examples/2_single_sample_custom_db/MLST_sepidermidis_types.txt?at=default&fileviewer=file-view-default)
+You can find an example file [here](https://github.com/SegataLab/metamlst/wiki/examples/MLST_sepidermidis_types.txt)
