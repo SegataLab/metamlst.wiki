@@ -1,6 +1,3 @@
-MetaMLST: Multilocus Sequence Typing from metagenomic data
--------------
-
 ## Building a custom DB with metamlst-index.py
 
 ***

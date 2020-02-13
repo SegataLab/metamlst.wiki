@@ -1,6 +1,3 @@
-MetaMLST: Multilocus Sequence Typing from metagenomic data
--------------
-
 ## Merging multiple outputs with metamlst-merge.py
 ***
 This script allows multiple intermediate files from MetaMLST.py to be cross-compared and merged together. The output is a list 
