@@ -9,7 +9,7 @@ MetaMLST-index builds and manages the internal MetaMLST SQLite database. Specifi
 + updates a database with additional MLST-loci sequences and MLST Sequence Types
 + creates Bowtie2 indexes from a database
 
-##▸ Usage
+## ▸ Usage
 
 ```
 usage: metamlst-index.py [-h] [-t TYPINGS] [-s SEQUENCES] [-q DUMP_DB]
@@ -55,7 +55,7 @@ optional arguments:
 
 ```
 
-##▸ Creating a new database
+## ▸ Creating a new database
 
 MetaMLST organizes publicly available MLST data in an internal SQLite database. 
 A premade version of the DB is available with MetaMLST, but you can generate your own starting from your MLST data.
@@ -72,7 +72,7 @@ metamlst-index.py -s MLST_SEQS.fasta -t MLST_TYPES.txt -d NEW_DATABASE.db
 
 *Note: You can run metamlst-index.py with both -s and -t (adds the sequences first, then the types), or run the -s and -t phases separately. Please note that in this case you have to perform the -s step before.*
 
-##▸ Updating an existing database with new sequences and typings
+## ▸ Updating an existing database with new sequences and typings
 
 To add types and sequences to an existing database, use:
 ```
@@ -83,7 +83,7 @@ Please consider that:
 * If you provide a typing file for a species already in the database, the old typing data will be deleted
 
 
-##▸ Loci Sequences File format
+## ▸ Loci Sequences File format
 
 This file contains the MLST sequences in **FASTA format**.
 If you have multiple typing files (e.g. one per species) you can either:
@@ -99,7 +99,7 @@ The file must be formatted in the following way:
 
 You can find an example file [here](https://bitbucket.org/CibioCM/metamlst/src/fe15fd9dedaed8548da8877497b98cfd85966174/examples/2_single_sample_custom_db/MLST_sepidermidis.fasta?at=default&fileviewer=file-view-default)
 
-##▸ Sequence Types (profiles) File format
+## ▸ Sequence Types (profiles) File format
 
 This file contains the MLST profiles in **tab-separated format**.
 If you have multiple typing files (e.g. one per species) you can either:

@@ -5,7 +5,7 @@ MetaMLST: Multilocus Sequence Typing from metagenomic data
 ***
 This script allows multiple intermediate files from MetaMLST.py to be cross-compared and merged together. The output is a list 
 
-##▸ Usage
+## ▸ Usage
 
 ```
 usage: metamlst-merge.py [-h] -d DB_PATH [--filter species1,species2...]
@@ -66,7 +66,7 @@ optional arguments:
 + **-j** *(Works with --outseqformat A and A+)*: If you specify -j field1, the FASTA entries' IDs will include the field1 associated with each sample. This option allows to specify a list of columns of the metadata file (i.e. the names of the columns) to embed the data associated with each sample in the sequences IDs the FASTA file. 
 + **-jgroup** *(Works with --outseqformat A and A+)*: Allows to group the entries of the FASTA file by Sequence Type, and not by sample. This means that if two samples share the same ST, they will be included only once in the file instead of two times. The metadata information (**-j**) will be a combination of the two sample's metadata. The correct usage of this command is: ``` 	... --meta METADATA_FILE --outseqformat A -j field1,field2 --jgroup```
 
-##▸ Interface
+## ▸ Interface
 
 ![MetaMLST-Output](https://github.com/SegataLab/metamlst/wiki/images/metamlst_2.png)
 
@@ -79,7 +79,7 @@ optional arguments:
 
 The last column accounts for the number of samples harboring a specific ST.
 
-##▸ Output Files
+## ▸ Output Files
 
 For each species analysed, these are the output files. The files are created in *INPUT_FOLDER/merged/*
 

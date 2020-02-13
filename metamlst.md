@@ -5,7 +5,7 @@ MetaMLST: Multilocus Sequence Typing from metagenomic data
 ***
 The core of the pipeline, it reconstructs the MLST-loci and saves the results in an an intermediate file (one file per sample analysed).
 
-##▸ Usage
+## ▸ Usage
 
 ```
 usage: metamlst.py [-h] [-o OUTPUT FOLDER] [-d DB PATH]
@@ -78,9 +78,8 @@ optional arguments:
 + **--nloci:** Allows to attempt the reconstruction of organisms for which not all loci are detectable in the sample. If the percentage of detected loci / total loci is lower than this thresholds, the sample will be discarded. By default it is set to 100% (all loci must be present to type). *Note: a locus is present if at least one reads matches against it.*
 
 
+## ▸ Example
 
-
-##▸ Example
 ```
 metamlst.py -d metamlstDB_2015.db YOUR_ALIGNMENTS.bam
 
@@ -88,7 +87,7 @@ metamlst.py -d metamlstDB_2015.db YOUR_ALIGNMENTS.bam
 
 Where -metamlstDB_2015.db is the MetaMLST-database and YOUR_ALIGNMENTS.bam is a Bowtie2 mapped BAM file, as done [**here**](https://github.com/SegataLab/metamlst/wiki/Home#-example-1-type-s-epidermidis-in-a-single-sample)
 
-##▸ Interface
+## ▸ Interface
 
 ![MetaMLST-Output](https://github.com/SegataLab/metamlst/wiki/images/metamlst_1.png?token=ea79774cf1f21fae439c56fb6cbcff46d6e9e2fa&rev=b7608d5122bf3bec67cca65ab79afd76974bb8db)
 
@@ -111,7 +110,7 @@ SNPs|Number of differences of the reconstructed locus w.r.t. the reference allel
 Confidence|Confidence score: 1 - Ns/L * 100
 Notes|Specifies whether the allele is a new allele (NEW) or not (--)
 
-##▸ Customizing the parameters
+## ▸ Customizing the parameters
 
 ### Low stringency thresholds (*not recommended*)
 
