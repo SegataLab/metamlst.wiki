@@ -1,5 +1,4 @@
 MetaMLST
-==============================
 Multilocus Sequence Typing from metagenomic data
 -------------
 MetaMLST is a computational tool for **strain level identification** from metagenomic data. It exploits the Multi Locus Sequence Typing approach and performs and *in-silico* reconstruction of the MLST-specific loci. 

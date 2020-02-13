@@ -1,7 +1,7 @@
 MetaMLST: Multilocus Sequence Typing from metagenomic data
 ==============================
 
-# metamlst-index.py
+## metamlst-index.py
 ***
 MetaMLST-index builds and manages the internal MetaMLST SQLite database. Specifically:
 

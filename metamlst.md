@@ -1,7 +1,7 @@
 MetaMLST: Multilocus Sequence Typing from metagenomic data
 ==============================
 
-# metamlst.py
+## metamlst.py
 ***
 The core of the pipeline, it reconstructs the MLST-loci and saves the results in an an intermediate file (one file per sample analysed).
 
