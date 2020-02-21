@@ -35,7 +35,7 @@ The MetaMLST consists of four phases:
 3. Detection of microbial targets and reconstruction of the sample-specific MLST loci ▸ [**metamlst.py**](https://github.com/SegataLab/metamlst/wiki/metamlst);
 4. ST calling and downstream comparative analysis ▸ [**metamlst-merge.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-merge)
 
-![Schema](http://segatalab.cibio.unitn.it/images/metamlst_working_concept.jpg)
+![Schema](http://segatalab.github.io/images/metamlst_working_concept.jpg)
 
 ## Specific Documentation
 ***
