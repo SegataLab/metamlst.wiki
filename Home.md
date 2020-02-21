@@ -24,7 +24,7 @@ MetaMLST **outputs** (by default in **./out**):
 + a visual list of detected MLST-trackable microbial species.
 + A tab-separated file containing the typings of each sample provided. One file for each species.
 + A tab-separated file containing the updated typing table (i.e. known and newly identified Sequence Types). One file for each species.
-+ A FASTA or CSV file containing the sequences of the MLST-reconstructed loci for each sample. One file for each species. *(see the --outseqformat option)*
++ A FASTA or CSV file containing the sequences of the MLST-reconstructed loci for each sample. One file for each species. (see the `--outseqformat option`)
 
 ## How it works
 ***
@@ -228,7 +228,7 @@ MetaMLST allows to update the database with newly detected sequnces and typing. 
 
 Run the following test script: **./metamlst_examples/6_reuse_the_db/test.sh**. The script executes the steps of **Example 4** on the SRS015937 sample, that harbors a new ST of *S. epidermidis*. The script then updates the database with:
 
-+ The updated sequences (./out/merged/sepidermidis_sequences.fna) (generated with the **--outseqformat B** of MetaMLST-merge)
++ The updated sequences (./out/merged/sepidermidis_sequences.fna) (generated with the `--outseqformat B` of MetaMLST-merge)
 + The updated ST table (./out/merged/sepidermidis_ST.txt), modified to include *"#sepidermidis|Staphylococcus epidermidis"* as first line.
 
 The pipeline is then re-run on the same sample, but with the new Database. The ST-100001 is then considered as "Known" (i.e. previously detected)
