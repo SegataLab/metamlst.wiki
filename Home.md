@@ -54,7 +54,7 @@ The MetaMLST consists of four phases:
 
 **Step 1:** Clone the repository (or download and extract the full repository from https://github.com/SegataLab/metamlst/):	
 ```
-git clone -recurse-submodules https://github.com/SegataLab/metamlst.git
+git clone --recurse-submodules https://github.com/SegataLab/metamlst.git
 cd metamlst
 ```
 
@@ -82,7 +82,7 @@ metamlst-merge.py ./out
 
 ## Examples ##
 
-You can find example-scripts here: [**MetaMLST Examples**](https://github.com/SegataLab/metamlst/downloads/metamlst_examples.zip). Unpack the archive and follow the instructions below to run MetaMLST on these test HMP samples. In each example, replace the ``.fastq`` file with your raw reads to run MetaMLST on your samples.
+You can find example-scripts here: [**MetaMLST Examples**](https://www.dropbox.com/s/xmbjj37k612f0rr/metamlst_examples.zip?dl=1). Unpack the archive and follow the instructions below to run MetaMLST on these test HMP samples. In each example, replace the ``.fastq`` file with your raw reads to run MetaMLST on your samples.
 
 Be sure to have metamlst scripts folder in your system path:
 
