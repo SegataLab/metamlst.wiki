@@ -25,6 +25,8 @@ MetaMLST **outputs** (by default in **./out**):
 + A tab-separated file containing the updated typing table (i.e. known and newly identified Sequence Types). One file for each species.
 + A FASTA or CSV file containing the sequences of the MLST-reconstructed loci for each sample. One file for each species. (see the `--outseqformat option`)
 
+**Note**: MetaMLST can identify new loci-sequences (i.e. sequences different to any other sequence in the database) or new STs (i.e. novel combinations of loci). Those are labelled with a progressive number greater than 100000 (i.e. ST 100001 will be your first novel ST).
+
 ## How it works
 ***
 The MetaMLST consists of four phases:
