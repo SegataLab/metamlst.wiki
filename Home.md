@@ -11,7 +11,7 @@ To use MetaMLST you will need the following packages and tools:
 * [Samtools](http://samtools.sourceforge.net/) >= 1.3.1
 * [Biopython](https://github.com/biopython/biopython) >= 1.63
 * [Pysam](http://pysam.readthedocs.io/en/latest/) >= 0.11.1
-* Python3
+* Python3 (mlst.py requires Python3 >= 3.7)
 
 
 ## Input & Output
