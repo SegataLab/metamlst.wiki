@@ -31,7 +31,7 @@ MetaMLST **outputs** (by default in **./out**):
 ***
 The MetaMLST consists of four phases:
 1. Retrieval of the available MLST data and creation of the MetaMLST-db ▸ [**metamlst-index.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-index);
-	+ *This step can be skipped if you use the pre-computed database (**metamlstDB_2019.db**)*, which will be downloaded automatically if you do not specify any custom db.
+	+ *This step can be skipped if you use the pre-computed database (**metamlstDB_2021.db**)*, which will be downloaded automatically if you do not specify any custom db.
 2. Mapping of the metagenomic reads against the retrieved reference sequences ▸ *(Bowtie2)*;
 3. Detection of microbial targets and reconstruction of the sample-specific MLST loci ▸ [**metamlst.py**](https://github.com/SegataLab/metamlst/wiki/metamlst);
 4. ST calling and downstream comparative analysis ▸ [**metamlst-merge.py**](https://github.com/SegataLab/metamlst/wiki/metamlst-merge)
@@ -83,20 +83,15 @@ metamlst-merge.py ./out
 ## Examples ##
 
 Check out the [**Examples Section**](https://github.com/SegataLab/metamlst/wiki/Examples) for practical examples on how to use MetaMLST: 
-You can also download some [**MetaMLST Examples Scripts**](https://www.dropbox.com/s/xmbjj37k612f0rr/metamlst_examples.zip?dl=1). 
+You can also download some [**MetaMLST Examples Scripts**](https://zenodo.org/record/4399251/files/metamlst_examples.zip?download=1). 
 
 # Useful Resources
-***
 
-+ [MetaMLST Users Support Group](https://groups.google.com/forum/#!forum/metamlst)
-
-**Public MLST sources:**
-
-+ [MLST.net](http://www.mlst.net/)
-+ [Pubmlst.org](http://pubmlst.org/)
-+ [MLST @ UoW](http://mlst.warwick.ac.uk/mlst/)
-
-**Visualization Tools**
-
++ [Pubmlst.org](https://pubmlst.org/)
 + [PHYLOViZ](http://www.phyloviz.net/): Minimum Spanning Trees generation and visualization
 + [Archaeopteryx](https://sites.google.com/site/cmzmasek/home/software/archaeopteryx): Phylogenetic Trees viewer
+
+# Help
+
++ [MetaMLST Users Support Group](https://groups.google.com/forum/#!forum/metamlst)
++ Write an email to _moreno.zolfo [at] unitn.it_
