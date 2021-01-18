@@ -1,6 +1,6 @@
 ## Examples ##
 
-You can find example-scripts here: [**MetaMLST Examples**](https://www.dropbox.com/s/xmbjj37k612f0rr/metamlst_examples.zip?dl=1). Unpack the archive and follow the instructions below to run MetaMLST on these test HMP samples. In each example, replace the ``.fastq`` file with your raw reads to run MetaMLST on your samples.
+You can find example-scripts here: [**MetaMLST Examples**](https://zenodo.org/record/4399251/files/metamlst_examples.zip?download=1). Unpack the archive and follow the instructions below to run MetaMLST on these test HMP samples. In each example, replace the ``.fastq`` file with your raw reads to run MetaMLST on your samples.
 
 Be sure to have metamlst scripts folder in your system path:
 
